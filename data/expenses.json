@@ -3,7 +3,7 @@
     "id": "mgs",
     "name": "MGS-Finance / TRS"
   },
-  "generated_at": "2026-12-27T00:22:27Z",
+  "generated_at": "2026-12-31T09:06:10Z",
   "expenses": [
     {
       "id": "ce54a078cb8c2b1c04bb765bc774bfa40e12d909afb457ee316e0930b5765079",
@@ -857,7 +857,7 @@
       "source": "gmail",
       "inbox": "gmail",
       "sender": "google.com",
-      "subject": "Google Cloud Platform & APIs: We've received your payment for 01E72F-05B067-5A5026",
+      "subject": "Google Cloud Platform & APIs: We've received your payment",
       "label": "Receipts",
       "also_seen_in": [],
       "file": null,
