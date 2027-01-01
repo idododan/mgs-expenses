@@ -3,7 +3,7 @@
     "id": "mgs",
     "name": "MGS-Finance / TRS"
   },
-  "generated_at": "2026-12-31T09:06:10Z",
+  "generated_at": "2027-01-01T22:24:37Z",
   "expenses": [
     {
       "id": "ce54a078cb8c2b1c04bb765bc774bfa40e12d909afb457ee316e0930b5765079",
@@ -1125,6 +1125,26 @@
       "file": null,
       "project": "mgs",
       "shared": false,
+      "receipt_total": null
+    },
+    {
+      "id": "6d4840590ffe365bc721411290d0a234aecb530c35020e91fe541cdc1ad54459",
+      "date": "2027-01-01",
+      "merchant": "Anthropic",
+      "merchant_raw": "Anthropic, PBC",
+      "reference": "2498-2536-7730",
+      "amount": 59.0,
+      "currency": "ILS",
+      "status": "ok",
+      "source": "gmail",
+      "inbox": "mgs-info",
+      "sender": "mail.anthropic.com",
+      "subject": "Your receipt from Anthropic, PBC #2498-2536-7730",
+      "label": "Receipts",
+      "also_seen_in": [],
+      "file": null,
+      "project": "mgs",
+      "shared": true,
       "receipt_total": null
     }
   ]
